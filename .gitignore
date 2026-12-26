@@ -1,0 +1,6 @@
+# Ignore temporary Playwright browser snapshots, screenshots, and logs
+.playwright-mcp/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
